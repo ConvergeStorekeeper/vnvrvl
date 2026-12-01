@@ -1,0 +1,14 @@
+{
+  "name": "binance-arbitrage-watcher",
+  "version": "1.0.0",
+  "description": "watch arbitrage opportunities",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "girino",
+  "license": "MIT",
+  "dependencies": {
+    "node-binance-api": "^1.0.33"
+  }
+}
